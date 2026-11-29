@@ -1,6 +1,6 @@
 {
-  "ultimaLectura": "2026-11-27T09:37:50",
-  "ultimoError": "2026-11-28T09:21:49 - No se han encontrado fases en la pagina (puede que haya cambiado su estructura).",
+  "ultimaLectura": "2026-11-29T09:23:35",
+  "ultimoError": null,
   "actual": [
     {
       "id": "bloque1",
@@ -76,7 +76,7 @@
       "id": "bloque5",
       "nombre": "Interior 2",
       "total": 30,
-      "disponibles": 11,
+      "disponibles": 10,
       "viviendas": [
         {
           "codigo": "121-B1-4-1A",
@@ -127,16 +127,6 @@
           "superficie": "112",
           "plano": "https://drive.google.com/uc?export=view&id=1ms__o169YLLJjB6gZzEgUz-XUjUud7vv",
           "url": "https://urbincasa.es/es/propiedad/3716-009169"
-        },
-        {
-          "codigo": "121-B1-5-4B",
-          "referencia": "3716-009210",
-          "planta": "4",
-          "dormitorios": "3",
-          "banos": "2",
-          "superficie": "100",
-          "plano": "https://drive.google.com/uc?export=view&id=1peT0UShLunHdGmqIuh9XyFahZnHJTZvR",
-          "url": "https://urbincasa.es/es/propiedad/3716-009210"
         },
         {
           "codigo": "121-B1-5-0B",
@@ -724,6 +714,47 @@
           "disponibles": 32
         }
       ]
+    },
+    {
+      "fecha": "2026-11-29T09:23:35",
+      "fases": [
+        {
+          "id": "bloque1",
+          "nombre": "Exterior 1",
+          "total": 23,
+          "disponibles": 0
+        },
+        {
+          "id": "bloque2",
+          "nombre": "Exterior 2",
+          "total": 18,
+          "disponibles": 2
+        },
+        {
+          "id": "bloque3",
+          "nombre": "Exterior 3",
+          "total": 12,
+          "disponibles": 2
+        },
+        {
+          "id": "bloque4",
+          "nombre": "Interior 1",
+          "total": 25,
+          "disponibles": 0
+        },
+        {
+          "id": "bloque5",
+          "nombre": "Interior 2",
+          "total": 30,
+          "disponibles": 10
+        },
+        {
+          "id": "bloque7",
+          "nombre": "Exterior 4",
+          "total": 39,
+          "disponibles": 32
+        }
+      ]
     }
   ],
   "cambios": [
@@ -773,6 +804,12 @@
       "fecha": "2026-11-27T09:37:50",
       "fase": "Exterior 4",
       "vivienda": "121-B1-4-1C",
+      "tipo": "ya no disponible"
+    },
+    {
+      "fecha": "2026-11-29T09:23:35",
+      "fase": "Interior 2",
+      "vivienda": "121-B1-5-4B",
       "tipo": "ya no disponible"
     }
   ]
