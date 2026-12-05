@@ -1,5 +1,5 @@
 {
-  "ultimaLectura": "2026-12-04T09:40:34",
+  "ultimaLectura": "2026-12-05T09:24:57",
   "ultimoError": null,
   "actual": [
     {
@@ -184,7 +184,7 @@
       "id": "bloque7",
       "nombre": "Exterior 4",
       "total": 39,
-      "disponibles": 32,
+      "disponibles": 31,
       "viviendas": [
         {
           "codigo": "121-B1-6-4C",
@@ -225,16 +225,6 @@
           "superficie": "91",
           "plano": "https://drive.google.com/uc?export=view&id=1ihq6xQuOBRumuAyxUmPH18r8DiJWFPmg",
           "url": "https://urbincasa.es/es/propiedad/3716-009235"
-        },
-        {
-          "codigo": "121-B1-6-3D",
-          "referencia": "3716-009230",
-          "planta": "3",
-          "dormitorios": "2",
-          "banos": "2",
-          "superficie": "92",
-          "plano": "https://drive.google.com/uc?export=view&id=1X_ufFM59tlXNTTqmjiPLjZnf2heU5mUP",
-          "url": "https://urbincasa.es/es/propiedad/3716-009230"
         },
         {
           "codigo": "121-B1-6-2D",
@@ -755,6 +745,47 @@
           "disponibles": 32
         }
       ]
+    },
+    {
+      "fecha": "2026-12-05T09:24:57",
+      "fases": [
+        {
+          "id": "bloque1",
+          "nombre": "Exterior 1",
+          "total": 23,
+          "disponibles": 0
+        },
+        {
+          "id": "bloque2",
+          "nombre": "Exterior 2",
+          "total": 18,
+          "disponibles": 2
+        },
+        {
+          "id": "bloque3",
+          "nombre": "Exterior 3",
+          "total": 12,
+          "disponibles": 2
+        },
+        {
+          "id": "bloque4",
+          "nombre": "Interior 1",
+          "total": 25,
+          "disponibles": 0
+        },
+        {
+          "id": "bloque5",
+          "nombre": "Interior 2",
+          "total": 30,
+          "disponibles": 10
+        },
+        {
+          "id": "bloque7",
+          "nombre": "Exterior 4",
+          "total": 39,
+          "disponibles": 31
+        }
+      ]
     }
   ],
   "cambios": [
@@ -810,6 +841,12 @@
       "fecha": "2026-11-29T09:23:35",
       "fase": "Interior 2",
       "vivienda": "121-B1-5-4B",
+      "tipo": "ya no disponible"
+    },
+    {
+      "fecha": "2026-12-05T09:24:57",
+      "fase": "Exterior 4",
+      "vivienda": "121-B1-6-3D",
       "tipo": "ya no disponible"
     }
   ]
